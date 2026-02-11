@@ -1,0 +1,68 @@
+{
+  "result": "fake",
+  "confidence": 0.85,
+  "riskLevel": "high",
+  "analysis": "해당 뉴스는 신뢰할 수 없는 출처에서 유포되었으며, 공식 기관 발표와 일치하지 않는 허위정보로 확인되었습니다.",
+  "indicators": [
+    "출처 불명의 SNS 계정에서 확산",
+    "공식 본부 발표와 상충하는 내용",
+    "사진 및 영상 조작 의혹"
+  ],
+  "claimSummary": "동북권 대규모 화학사고 발생 주장 - 화학 물질 유출로 수천 명 피해",
+  "keyPoints": [
+    "화학 공장 폭발 및 유독 가스 유출 주장",
+    "주민 대피령 발령 및 인명 피해 발생 주장",
+    "관련 영상은 과거 사건 편집물"
+  ],
+  "evidenceGaps": [
+    "최근 공식 상황 보고서 부재",
+    "지역 뉴스 미병"
+  ],
+  "references": [
+    {
+      "source_id": "mvp-src-20260211-001",
+      "source_type": "llm_generated",
+      "title": "동북권 화학사고 관련 공식 본부 브리핑",
+      "publisher": "연합뉴스",
+      "domain": "n.news.naver.com",
+      "published_at": "2026-02-11T01:23:45Z",
+      "snippet": "현재 동북권 지역에서 화학사고는 발생하지 않았으며, 관련 주장은 사실이 아님을 확인합니다.",
+      "confidence": 0.95
+    }
+  ],
+  "classifier": {
+    "3-class": "거짓",
+    "근거": [
+      "공식 본부 상황 보고서에서 해당 사고 미기록",
+      "연합뉴스 등 주요 언론사 병 없음",
+      "동영상은 2023년 해외 화학사고 편집물"
+    ],
+    "confidence": 0.85,
+    "글작성시간": "2026-02-11T00:30:00.000Z",
+    "좋아요수": 124,
+    "공유수": 90,
+    "조회수": 4100
+  },
+  "metadata": {
+    "url": "https://n.news.naver.com/article/123/4567890",
+    "canonicalUrl": "https://n.news.naver.com/article/123/4567890",
+    "domain": "n.news.naver.com",
+    "press": "연합뉴스",
+    "body": "동북권 지역에서 대규모 화학사고가 발생했다는 주장이 SNS에서 확산되고 있으나, 관련 당국은 이를 부인하며 사실이 아니라고 밝혔습니다. 해당 주장은 출처 불명의 계정에서 시작되었으며...",
+    "publishedAt": "2026-02-11T15:10:00.000Z",
+    "likeCount": 124,
+    "dislikeCount": 8,
+    "shareCount": 90,
+    "viewCount": 98321,
+    "fetchedByInternalCrawler": true,
+    "crawlerSource": "local_jsonl",
+    "crawlerError": null
+  },
+  "rag": {
+    "enabled": true,
+    "contextCount": 3,
+    "generator": "llm"
+  },
+  "offline": false,
+  "source": "llm-news-classifier"
+}

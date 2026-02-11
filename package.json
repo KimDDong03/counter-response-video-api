@@ -1,0 +1,16 @@
+{
+  "name": "counter-response-video-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "REST API for misinformation counter-response video generation",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "playwright-core": "^1.55.1"
+  }
+}
